@@ -9,7 +9,7 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# Least privilege: the GITHUB_TOKEN can only read the code.
+# Least  can only read the code.
 permissions:
   contents: read
 
